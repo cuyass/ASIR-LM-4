@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+      <meta charset="UTF-8">
+      <link rel="stylesheet" href="main.css">
+      <title>Lenguajes de Marca - Actividad 4 por Mariona Cuyàs</title>
+  </head>
+
+  <body>
+    <form>
+      <h1>Formulario de Registro</h1>
+
+      <div class="form-group">
+        <label for="nombre">Nombre:</label>
+        <input id="nombre" type="text" required/>
+      </div>
+
+      <div class="form-group">
+        <label for="genero">Género:</label>
+        <select id="genero" required>
+          <option value="" disabled selected>Elige una opción...</option>
+          <option value="femenino">Femenino</option>
+          <option value="masculino">Masculino</option>
+          <option value="no-binario">No-binario</option>
+          <option value="no-decir">Prefiero no decirlo</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="fecha">Fecha de nacimiento:</label>
+        <input id="fecha" type="date" required/>
+      </div>
+
+      <div class="form-group">
+        <label>Tipo de suscripción:</label>
+        <div>
+          <input id="diario" type="radio" name="suscripcion" value="diario">
+          <label for="diario">Diario</label>
+
+          <input id="semanal" type="radio" name="suscripcion" value="semanal">
+          <label for="semanal">Semanal</label>
+          
+          <input id="mensual" type="radio" name="suscripcion" value="mensual"> 
+          <label for="mensual">Mensual</label>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="descripcion">Descripción:</label>
+        <textarea id="descripcion" rows="4" cols="50" placeholder="Escribe una breve descripción..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <button type="submit">Enviar</button>
+      </div>
+    </form>
+  </body>
+</html>
